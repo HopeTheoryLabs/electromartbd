@@ -1,0 +1,737 @@
+[
+  {
+    "i": 0,
+    "cat": "Development Boards",
+    "n": "Arduino Uno R3 SMD Version",
+    "u": "arduino-uno-r3-bangladesh",
+    "p": 520,
+    "s": "● In stock",
+    "box": "1 × Arduino Uno R3 SMD Version",
+    "detail": "520",
+    "list": [
+      "Microcontroller: ATmega328P",
+      "Operating Voltage: 5V",
+      "14 Digital I/O Pins (6 provide PWM output)"
+    ]
+  },
+  {
+    "i": 1,
+    "cat": "Development Boards",
+    "n": "Arduino Nano V3.0",
+    "u": "arduino-nano-bd",
+    "p": 450,
+    "s": "● In stock",
+    "box": "1 × Arduino Nano V3.0, Pin headers",
+    "detail": "450",
+    "list": [
+      "Microcontroller: ATmega328P",
+      "Operating Voltage: 5V",
+      "Compact size for breadboards"
+    ]
+  },
+  {
+    "i": 2,
+    "cat": "Development Boards",
+    "n": "NodeMCU ESP8266",
+    "u": "nodemcu-esp8266-bd",
+    "p": 350,
+    "s": "● In stock",
+    "box": "",
+    "detail": "350",
+    "list": [
+      "Microcontroller: ESP8266",
+      "Built-in WiFi 802.11 b/g/n",
+      "Operating Voltage: 3.3V"
+    ]
+  },
+  {
+    "i": 3,
+    "cat": "Development Boards",
+    "n": "Raspberry Pi 4 Model B",
+    "u": "raspberry-pi-4-bangladesh",
+    "p": 14500,
+    "s": "● In stock",
+    "box": "",
+    "detail": "14500",
+    "list": [
+      "Processor: Broadcom BCM2711, quad-core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz",
+      "Dual-band 2.4 GHz and 5.0 GHz IEEE 802.11b/g/n/ac wireless LAN",
+      "Bluetooth 5.0, BLE"
+    ]
+  },
+  {
+    "i": 4,
+    "cat": "Development Boards",
+    "n": "ESP32 Development Board",
+    "u": "esp32-development-board-bd",
+    "p": 600,
+    "s": "● In stock",
+    "box": "",
+    "detail": "600",
+    "list": [
+      "Processor: Dual-core Tensilica Xtensa LX6",
+      "Clock Speed: Up to 240 MHz",
+      "Integrated Wi-Fi (802.11 b/g/n) and Bluetooth v4.2/BLE"
+    ]
+  },
+  {
+    "i": 5,
+    "cat": "Development Boards",
+    "n": "Arduino Mega 2560",
+    "u": "arduino-mega-bd",
+    "p": 1970,
+    "s": "● In stock",
+    "box": "1 × Arduino Mega 2560 Board",
+    "detail": "1970",
+    "list": [
+      "Microcontroller: ATmega2560",
+      "54 Digital I/O Pins (15 PWM)",
+      "16 Analog Input Pins"
+    ]
+  },
+  {
+    "i": 6,
+    "cat": "Development Boards",
+    "n": "Arduino Pro Mini",
+    "u": "arduino-pro-mini-bd",
+    "p": 380,
+    "s": "● In stock",
+    "box": "1 × Arduino Pro Mini board (pin headers included)",
+    "detail": "380",
+    "list": [
+      "Microcontroller: ATmega328P",
+      "Operating Voltage: 5V (8MHz/3.3V variants also available — confirm variant while ordering)",
+      "14 Digital I/O Pins, 8 Analog Inputs"
+    ]
+  },
+  {
+    "i": 7,
+    "cat": "Development Boards",
+    "n": "Raspberry Pi Pico",
+    "u": "raspberry-pi-pico-bd",
+    "p": 1040,
+    "s": "● In stock",
+    "box": "1 × Raspberry Pi Pico board (pre-soldered headers)",
+    "detail": "1040",
+    "list": [
+      "Processor: RP2040 dual-core Arm Cortex-M0+ @ 133 MHz",
+      "264KB SRAM and 2MB on-board Flash",
+      "26 multi-function GPIO pins (3 analog inputs)"
+    ]
+  },
+  {
+    "i": 8,
+    "cat": "Development Boards",
+    "n": "ESP32-CAM with OV2640 Camera",
+    "u": "esp32-cam-bd",
+    "p": 1150,
+    "s": "● In stock",
+    "box": "1 × ESP32-CAM board, 1 × OV2640 camera module",
+    "detail": "1150",
+    "list": [
+      "Processor: ESP32-S dual-core, WiFi 2.4GHz + Bluetooth",
+      "Camera: OV2640 2MP (supports up to UXGA 1600×1200)",
+      "MicroSD card slot for photo and video storage"
+    ]
+  },
+  {
+    "i": 9,
+    "cat": "Passive Components",
+    "n": "5mm LED (Red, Green, Blue, Yellow, White)",
+    "u": "5mm-led-bd",
+    "p": 5,
+    "s": "● In stock",
+    "box": "",
+    "detail": "5",
+    "list": [
+      "Available Colors: Red, Green, Blue, Yellow, White, Orange, RGB",
+      "Diameter: 5 mm",
+      "Forward Voltage: 2.0–3.3 V (depends on color)"
+    ]
+  },
+  {
+    "i": 10,
+    "cat": "Passive Components",
+    "n": "Resistor Pack",
+    "u": "resistor-pack-bangladesh",
+    "p": 20,
+    "s": "● In stock",
+    "box": "10 × 220Ω resistors",
+    "detail": "20",
+    "list": [
+      "Resistance: 220Ω",
+      "Pack size: 10 pieces",
+      "Carbon film type"
+    ]
+  },
+  {
+    "i": 11,
+    "cat": "Passive Components",
+    "n": "Capacitor Kit",
+    "u": "capacitor-kit-bd",
+    "p": 180,
+    "s": "● In stock",
+    "box": "",
+    "detail": "180",
+    "list": [
+      "Includes both ceramic disc and aluminum electrolytic types",
+      "Various capacitance values (pF to µF range)",
+      "Voltage ratings suited for typical 5V-12V circuits"
+    ]
+  },
+  {
+    "i": 12,
+    "cat": "Passive Components",
+    "n": "Breadboard 830 Tie Points",
+    "u": "breadboard-830-tie-points-bd",
+    "p": 160,
+    "s": "● In stock",
+    "box": "",
+    "detail": "160",
+    "list": [
+      "830 total Tie Points",
+      "2 Power Lanes",
+      "Standard 2.54mm pitch"
+    ]
+  },
+  {
+    "i": 13,
+    "cat": "Passive Components",
+    "n": "Jumper Wire (Male to Male)",
+    "u": "jumper-wire-male-to-male-bd",
+    "p": 85,
+    "s": "● In stock",
+    "box": "",
+    "detail": "85",
+    "list": [
+      "40 individual wires per ribbon",
+      "Male to Male jumper headers",
+      "20cm length"
+    ]
+  },
+  {
+    "i": 14,
+    "cat": "Accessories & Power",
+    "n": "18650 Li-ion Rechargeable Battery 3.7V 2500mAh",
+    "u": "18650-li-ion-battery-bd",
+    "p": 300,
+    "s": "● In stock",
+    "box": "1 × 18650 Li-ion Rechargeable Battery 3.7V 2500mAh",
+    "detail": "300",
+    "list": [
+      "Model: 18650 Li-ion rechargeable cell",
+      "Nominal Voltage: 3.7V",
+      "Capacity: 2500mAh"
+    ]
+  },
+  {
+    "i": 15,
+    "cat": "Accessories & Power",
+    "n": "18650 Li-ion Rechargeable Battery 3.7V (B Grade)",
+    "u": "18650-li-ion-battery-b-grade-bd",
+    "p": 110,
+    "s": "● In stock",
+    "box": "1 × 18650 Red 3.7V Li-ion Battery (Button Top)",
+    "detail": "110",
+    "list": [
+      "Battery Type: 18650 Li-ion rechargeable cell",
+      "Nominal Voltage: 3.7V",
+      "Terminal Style: Button Top"
+    ]
+  },
+  {
+    "i": 16,
+    "cat": "Accessories & Power",
+    "n": "CH340G USB to TTL Converter",
+    "u": "usb-to-ttl-ch340-bd",
+    "p": 200,
+    "s": "● In stock",
+    "box": "1 × CH340G USB to TTL Converter module",
+    "detail": "200",
+    "list": [
+      "Chip: CH340G USB to serial",
+      "Selectable 3.3V / 5V output",
+      "TX, RX, VCC, GND pins"
+    ]
+  },
+  {
+    "i": 17,
+    "cat": "Accessories & Power",
+    "n": "DT-830B Digital Multimeter",
+    "u": "digital-multimeter-bd",
+    "p": 450,
+    "s": "● In stock",
+    "box": "1 × DT-830B Digital Multimeter, 1 × test lead pair",
+    "detail": "450",
+    "list": [
+      "DC Voltage: up to 600V",
+      "AC Voltage: up to 600V",
+      "DC Current: up to 10A"
+    ]
+  },
+  {
+    "i": 18,
+    "cat": "Accessories & Power",
+    "n": "10000mAh Power Bank",
+    "u": "power-bank-bangladesh",
+    "p": 950,
+    "s": "● In stock",
+    "box": "1 × 10000mAh Power Bank, 1 × USB charging cable",
+    "detail": "950",
+    "list": [
+      "Capacity: 10000mAh",
+      "Dual USB output",
+      "LED charge indicator"
+    ]
+  },
+  {
+    "i": 19,
+    "cat": "Accessories & Power",
+    "n": "New Leader 9V Battery (6F22)",
+    "u": "9v-battery-bd",
+    "p": 60,
+    "s": "● In stock",
+    "box": "1 × New Leader 9V Battery (6F22)",
+    "detail": "60",
+    "list": [
+      "Voltage: 9V",
+      "Model: 6F22 (PP3 size)",
+      "Type: Extra Heavy Duty"
+    ]
+  },
+  {
+    "i": 20,
+    "cat": "Accessories & Power",
+    "n": "HW-298 DC-DC Step-Down USB Charging Module",
+    "u": "hw298-usb-charging-module-bd",
+    "p": 110,
+    "s": "● In stock",
+    "box": "1 × HW-298 DC-DC Step-Down USB Charging Module",
+    "detail": "110",
+    "list": [
+      "Input voltage: approx. 6V-32V DC",
+      "Output: 5V USB Type-A port",
+      "QC3.0 fast-charging support"
+    ]
+  },
+  {
+    "i": 21,
+    "cat": "Sensors & Modules",
+    "n": "DHT11 Temperature & Humidity Sensor Module",
+    "u": "dht11-sensor-bangladesh",
+    "p": 140,
+    "s": "● In stock",
+    "box": "1 × DHT11 Sensor Module",
+    "detail": "140",
+    "list": [
+      "Measures temperature: 0–50°C (±2°C accuracy)",
+      "Measures humidity: 20–90% RH (±5% accuracy)",
+      "Operating Voltage: 3.3V to 5V"
+    ]
+  },
+  {
+    "i": 22,
+    "cat": "Sensors & Modules",
+    "n": "HC-SR04 Ultrasonic Distance Sensor",
+    "u": "hc-sr04-ultrasonic-sensor-bd",
+    "p": 110,
+    "s": "● In stock",
+    "box": "1 × HC-SR04 Ultrasonic Sensor",
+    "detail": "110",
+    "list": [
+      "Measuring Range: 2cm – 400cm",
+      "Operating Voltage: 5V DC",
+      "Quiescent Current: <2mA"
+    ]
+  },
+  {
+    "i": 23,
+    "cat": "Sensors & Modules",
+    "n": "SG90 Servo Motor",
+    "u": "servo-motor-sg90-bd",
+    "p": 160,
+    "s": "● In stock",
+    "box": "",
+    "detail": "160",
+    "list": [
+      "Weight: 9g",
+      "Operating Voltage: 4.8V - 6.0V",
+      "Stall Torque: 1.8 kg/cm"
+    ]
+  },
+  {
+    "i": 24,
+    "cat": "Sensors & Modules",
+    "n": "16x2 LCD with I2C",
+    "u": "lcd-16x2-i2c-bd",
+    "p": 270,
+    "s": "● In stock",
+    "box": "",
+    "detail": "270",
+    "list": [
+      "16 characters x 2 lines display",
+      "Blue backlight with white characters",
+      "Integrated I2C module (PCF8574T)"
+    ]
+  },
+  {
+    "i": 25,
+    "cat": "Sensors & Modules",
+    "n": "MQ-2 Gas Sensor Module",
+    "u": "mq2-gas-sensor-bd",
+    "p": 140,
+    "s": "● In stock",
+    "box": "1 × MQ-2 Gas Sensor Module",
+    "detail": "140",
+    "list": [
+      "Detects: LPG, smoke, alcohol, propane, hydrogen, methane, CO",
+      "Operating Voltage: 5V DC",
+      "Analog and Digital output pins"
+    ]
+  },
+  {
+    "i": 26,
+    "cat": "Sensors & Modules",
+    "n": "HC-05 Bluetooth Module",
+    "u": "hc-05-bluetooth-module-bd",
+    "p": 410,
+    "s": "● In stock",
+    "box": "",
+    "detail": "410",
+    "list": [
+      "Bluetooth 2.0+EDR (Enhanced Data Rate)",
+      "Default Baud Rate: 9600 (Data Mode), 38400 (AT Mode)",
+      "Operating Voltage: 3.6V to 6V DC (5V recommended)"
+    ]
+  },
+  {
+    "i": 27,
+    "cat": "Sensors & Modules",
+    "n": "L7805CV Voltage Regulator",
+    "u": "l7805cv-voltage-regulator-bd",
+    "p": 25,
+    "s": "● In stock",
+    "box": "",
+    "detail": "25",
+    "list": [
+      "Output Voltage: 5V",
+      "Maximum Output Current: 1.5A",
+      "Internal Thermal Overload Protection"
+    ]
+  },
+  {
+    "i": 28,
+    "cat": "Sensors & Modules",
+    "n": "L298N Motor Driver Module",
+    "u": "l298n-motor-driver-module-bd",
+    "p": 200,
+    "s": "● In stock",
+    "box": "",
+    "detail": "200",
+    "list": [
+      "Driver Chip: L298N dual H-bridge",
+      "Motor Supply Voltage: 5V to 35V",
+      "Logic Voltage: 5V"
+    ]
+  },
+  {
+    "i": 29,
+    "cat": "Sensors & Modules",
+    "n": "MPU6050 6-DOF Accelerometer & Gyroscope Module",
+    "u": "mpu6050-accelerometer-gyroscope-bangladesh",
+    "p": 260,
+    "s": "● In stock",
+    "box": "",
+    "detail": "260",
+    "list": [
+      "6-axis motion tracking capability (3-axis Gyroscope + 3-axis Accelerometer)",
+      "Onboard Digital Motion Processor (DMP) for sensor fusion",
+      "I2C communication interface"
+    ]
+  },
+  {
+    "i": 30,
+    "cat": "Sensors & Modules",
+    "n": "TCRT5000 Infrared Reflective Sensor Module",
+    "u": "tcrt5000-ir-sensor-bangladesh",
+    "p": 140,
+    "s": "● In stock",
+    "box": "",
+    "detail": "140",
+    "list": [
+      "Dual output modes: Digital (DO) and Analog (AO)",
+      "Onboard LM393 comparator chip for clean digital signals",
+      "Adjustable sensitivity via built-in potentiometer"
+    ]
+  },
+  {
+    "i": 31,
+    "cat": "Sensors & Modules",
+    "n": "TB6612FNG Dual DC Motor Driver Module",
+    "u": "tb6612fng-dual-motor-driver-bangladesh",
+    "p": 250,
+    "s": "● In stock",
+    "box": "",
+    "detail": "250",
+    "list": [
+      "High efficiency MOSFET H-bridge design",
+      "Controls two DC motors or one stepper motor",
+      "Ultra-compact and lightweight, no heatsink required"
+    ]
+  },
+  {
+    "i": 32,
+    "cat": "Sensors & Modules",
+    "n": "N20 Micro Gear Motor",
+    "u": "n20-micro-gear-motor-bd",
+    "p": 320,
+    "s": "● In stock",
+    "box": "",
+    "detail": "320",
+    "list": [
+      "Metal gearbox for durability",
+      "Operating Voltage: 3V - 6V DC",
+      "Compact size and lightweight"
+    ]
+  },
+  {
+    "i": 33,
+    "cat": "Sensors & Modules",
+    "n": "N20 Motor Wheel",
+    "u": "n20-motor-wheel-bd",
+    "p": 100,
+    "s": "● In stock",
+    "box": "",
+    "detail": "100",
+    "list": [
+      "High-grip rubber tire",
+      "D-shaped D-hole hub for N20 motor shafts",
+      "Durable plastic rim"
+    ]
+  },
+  {
+    "i": 34,
+    "cat": "Sensors & Modules",
+    "n": "N20 Motor Mount Bracket",
+    "u": "n20-motor-mount-bracket-bd",
+    "p": 60,
+    "s": "● In stock",
+    "box": "",
+    "detail": "60",
+    "list": [
+      "Designed specifically for N20 motors",
+      "Durable plastic construction",
+      "Includes screws and nuts for mounting"
+    ]
+  },
+  {
+    "i": 35,
+    "cat": "Sensors & Modules",
+    "n": "HC-SR501 PIR Motion Sensor",
+    "u": "pir-motion-sensor-bd",
+    "p": 110,
+    "s": "● In stock",
+    "box": "1 × HC-SR501 PIR Motion Sensor Module",
+    "detail": "110",
+    "list": [
+      "Detection range: up to 7 meters",
+      "Detection angle: ~110° cone",
+      "Operating Voltage: 4.5V–20V DC"
+    ]
+  },
+  {
+    "i": 36,
+    "cat": "Sensors & Modules",
+    "n": "DHT22 (AM2302) Temperature & Humidity Sensor",
+    "u": "dht22-sensor-bangladesh",
+    "p": 270,
+    "s": "● In stock",
+    "box": "1 × DHT22 (AM2302) sensor module",
+    "detail": "270",
+    "list": [
+      "Temperature: -40°C to +80°C (±0.5°C accuracy)",
+      "Humidity: 0–100% RH (±2–5% accuracy)",
+      "Operating Voltage: 3.3V to 5V"
+    ]
+  },
+  {
+    "i": 37,
+    "cat": "Sensors & Modules",
+    "n": "Soil Moisture Sensor",
+    "u": "soil-moisture-sensor-bd",
+    "p": 90,
+    "s": "● In stock",
+    "box": "1 × soil moisture probe, 1 × comparator module, 1 × connecting wire",
+    "detail": "90",
+    "list": [
+      "Dual output: Analog (AO) and Digital (DO)",
+      "Adjustable threshold via onboard potentiometer",
+      "Operating Voltage: 3.3V to 5V"
+    ]
+  },
+  {
+    "i": 38,
+    "cat": "Sensors & Modules",
+    "n": "5V Relay Module (1 Channel)",
+    "u": "relay-module-5v-bd",
+    "p": 90,
+    "s": "● In stock",
+    "box": "1 × 5V 1-channel relay module",
+    "detail": "90",
+    "list": [
+      "Contact rating: 10A 250VAC / 10A 30VDC",
+      "Optocoupler isolation between coil and logic",
+      "Active HIGH trigger with onboard indicator LEDs"
+    ]
+  },
+  {
+    "i": 39,
+    "cat": "Sensors & Modules",
+    "n": "RFID-RC522 Kit with Keyfob & Card",
+    "u": "rfid-rc522-bangladesh",
+    "p": 180,
+    "s": "● In stock",
+    "box": "1 × RC522 module, 1 × keyfob tag, 1 × card tag, pin headers",
+    "detail": "180",
+    "list": [
+      "Frequency: 13.56MHz (ISO14443A standard)",
+      "SPI interface for easy connection",
+      "Operating Voltage: 3.3V (5V-tolerant logic with care)"
+    ]
+  },
+  {
+    "i": 40,
+    "cat": "Sensors & Modules",
+    "n": "DS3231 Real Time Clock Module",
+    "u": "ds3231-rtc-module-bd",
+    "p": 360,
+    "s": "● In stock",
+    "box": "1 × DS3231 RTC module",
+    "detail": "360",
+    "list": [
+      "Chip: DS3231SN temperature-compensated RTC",
+      "Accuracy: ±2ppm (0°C to +40°C)",
+      "I2C interface (works with Arduino, ESP32, Raspberry Pi)"
+    ]
+  },
+  {
+    "i": 41,
+    "cat": "Sensors & Modules",
+    "n": "0.96\" OLED Display (I2C, 128×64)",
+    "u": "oled-display-096-i2c-bd",
+    "p": 330,
+    "s": "● In stock",
+    "box": "1 × 0.96\" OLED display module (I2C)",
+    "detail": "330",
+    "list": [
+      "Resolution: 128 × 64 pixels, self-emitting OLED",
+      "Driver: SSD1306, I2C address 0x3C",
+      "Operating Voltage: 3.3V to 5V"
+    ]
+  },
+  {
+    "i": 42,
+    "cat": "Sensors & Modules",
+    "n": "Mini DC Water Pump (5V-6V)",
+    "u": "mini-water-pump-5v-bd",
+    "p": 180,
+    "s": "● In stock",
+    "box": "1 × Mini DC Water Pump (5V-6V)",
+    "detail": "180",
+    "list": [
+      "Rated voltage: DC 6V (also runs from a 5V USB or Arduino supply)",
+      "Type: micro centrifugal submersible pump",
+      "Plastic body with strainer inlet and side outlet nozzle"
+    ]
+  },
+  {
+    "i": 43,
+    "cat": "Sensors & Modules",
+    "n": "LM2596 DC-DC Buck Converter (Step-Down Voltage Regulator)",
+    "u": "lm2596-buck-converter-bd",
+    "p": 100,
+    "s": "● In stock",
+    "box": "1 × LM2596 DC-DC buck converter module",
+    "detail": "100",
+    "list": [
+      "Chip: LM2596S-ADJ",
+      "Input voltage: approx. 4V–40V DC",
+      "Output voltage: adjustable approx. 1.25V–35V (must be lower than input)"
+    ]
+  },
+  {
+    "i": 44,
+    "cat": "Sensors & Modules",
+    "n": "XL6009 DC-DC Boost Converter (Step-Up Voltage Regulator)",
+    "u": "xl6009-boost-converter-bd",
+    "p": 100,
+    "s": "● In stock",
+    "box": "1 × XL6009 DC-DC boost converter module",
+    "detail": "100",
+    "list": [
+      "Chip: XL6009E1",
+      "Input voltage: approx. 3V–32V DC",
+      "Output voltage: adjustable approx. 5V–35V (must be higher than input)"
+    ]
+  },
+  {
+    "i": 45,
+    "cat": "Sensors & Modules",
+    "n": "4WD Smart Car Chassis Kit",
+    "u": "4wd-car-chassis-bd",
+    "p": 900,
+    "s": "● In stock",
+    "box": "1 × double-deck acrylic chassis, 4 × TT gear motors, 4 × wheels, 1 × battery holder, screws and spacers set",
+    "detail": "900",
+    "list": [
+      "4 × TT gear motors with wires",
+      "4 × rubber wheels (approx. 65mm)",
+      "Double-deck acrylic chassis with mounting holes"
+    ]
+  },
+  {
+    "i": 46,
+    "cat": "Project Kits",
+    "n": "Environmental Monitoring Kit (ESP32 + DHT22 + OLED)",
+    "u": "environmental-monitoring-kit-bd",
+    "p": 1150,
+    "s": "● In stock",
+    "box": "1 × ESP32 Development Board, 1 × DHT22 Sensor, 1 × 0.96\" OLED I2C Display, Jumper wires",
+    "detail": "1150",
+    "list": [
+      "ESP32 dual-core board with WiFi & Bluetooth",
+      "DHT22 temperature & humidity sensor",
+      "0.96\" I2C OLED display (128x64)"
+    ]
+  },
+  {
+    "i": 47,
+    "cat": "Project Kits",
+    "n": "RFID Access & Attendance Kit (RC522)",
+    "u": "rfid-attendance-kit-bd",
+    "p": 350,
+    "s": "● In stock",
+    "box": "1 × RC522 RFID Reader, 1 × RFID Card, 1 × RFID Key Tag, Jumper wires",
+    "detail": "350",
+    "list": [
+      "RC522 13.56MHz RFID reader (SPI, 3.3V)",
+      "1 RFID card + 1 key fob tag",
+      "Jumper wires included"
+    ]
+  },
+  {
+    "i": 48,
+    "cat": "Project Kits",
+    "n": "Obstacle-Avoiding Robot Kit",
+    "u": "obstacle-avoiding-robot-kit-bd",
+    "p": 1550,
+    "s": "● In stock",
+    "box": "1 × HC-SR04 Sensor, 1 × L298N Motor Driver, 2 × Gear Motors, 2 × Wheels, 1 × Robot Chassis, Jumper wires",
+    "detail": "1550",
+    "list": [
+      "HC-SR04 ultrasonic distance sensor",
+      "L298N dual motor driver",
+      "2 gear motors with 2 wheels"
+    ]
+  }
+]
